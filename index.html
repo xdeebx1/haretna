@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حارتنا | تمشّى في حارة مصرية قديمة</title>
+<meta name="description" content="تمشّى بالسكرول في حارة مصرية قديمة وادخل كل محل واسمع حكايته.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Reem+Kufi:wght@500;700&family=Cairo:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain"></div>
+<div class="progress"><span id="bar"></span></div>
+<nav class="nav" id="nav" aria-label="المحلات"></nav>
+<button class="sound" id="sound" aria-pressed="false" title="أجواء الحارة">🔇 أجواء</button>
+
+<header class="hero">
+  <div class="lamps" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <p class="kicker">رحلة بالسكرول</p>
+  <h1>حارتنا</h1>
+  <p class="lead">ريحة العيش، ونَفَس القهوة، وجيران زي الأهل.<br>تعالى نتمشّى في الحارة وندخل كل محل.</p>
+  <a href="#shop-0" class="enter">ادخل الحارة</a>
+  <svg class="skyline" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#1d120d" d="M0 220V120h60V80h50v40h40V60h60v60h50V90h70v30h60V50h50v70h60V100h80v20h50V70h60v50h70V90h50v30h60V60h60v60h60V100h60v120z"/>
+    <g fill="#f5c26b" opacity=".85"><rect x="75" y="95" width="8" height="12"/><rect x="215" y="80" width="8" height="12"/><rect x="420" y="70" width="8" height="12"/><rect x="640" y="110" width="8" height="12"/><rect x="860" y="85" width="8" height="12"/><rect x="1010" y="75" width="8" height="12"/></g>
+  </svg>
+</header>
+
+<main id="alley"></main>
+
+<section class="values" id="values">
+  <h2>قيم من الحارة</h2>
+  <div class="vgrid">
+    <article><b>الجدعنة</b><p>اللي عنده زيادة يسأل على اللي محتاج، من غير ما حد يطلب.</p></article>
+    <article><b>احترام الكبير</b><p>السلام قبل الكلام، والمقام محفوظ لكل واحد.</p></article>
+    <article><b>الجيرة</b><p>طبق الأكل ما بيروحش فاضي، وباب الجار مفتوح وقت الشدة.</p></article>
+    <article><b>الأمانة</b><p>الكلمة بحق، والسمعة أغلى من أي بضاعة.</p></article>
+  </div>
+</section>
+
+<section class="quiz" id="quiz">
+  <h2>مين بيقول كده في الحارة؟</h2>
+  <p class="qsub">اختار صاحب الجملة.</p>
+  <div id="qbox"></div>
+</section>
+
+<section class="mapsec" id="mapsec">
+  <h2>خريطة الحارة</h2>
+  <svg viewBox="0 0 800 260" class="map" role="img" aria-label="خريطة الحارة">
+    <rect x="20" y="95" width="760" height="70" rx="10" fill="#3a2518"/>
+    <path d="M30 130H770" stroke="#f5c26b" stroke-dasharray="10 10" opacity=".5"/>
+    <g id="mapdots"></g>
+  </svg>
+  <p class="qsub">اضغط على أي محل علشان تروحله.</p>
+</section>
+
+<footer>
+  <p>حارتنا · موقع تراثي للهواة</p>
+  <p class="small">الرسومات والأصوات متولدة بالكود، ومفيش صور أو تسجيلات محمية بحقوق.</p>
+</footer>
+
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="mtitle">
+  <div class="sheet">
+    <button class="close" id="close" aria-label="إغلاق">✕</button>
+    <div class="mart" id="mart"></div>
+    <h3 id="mtitle"></h3>
+    <p class="mtag" id="mtag"></p>
+    <div id="mbody"></div>
+    <ul class="things" id="mthings"></ul>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
